@@ -24,6 +24,16 @@
         "url": "https://groups.google.com/g/nwjs-general?pli=1"
       },
       {
+        "icon": "Bluesky",
+        "title": "@nwjs.io",
+        "url": "https://bsky.app/profile/nwjs.io"
+      },
+      {
+        "icon": "Bluesky",
+        "title": "#nwjs",
+        "url": "https://bsky.app/hashtag/nwjs"
+      },
+      {
         "icon": "Twitter",
         "title": "@nw_js",
         "url": "https://twitter.com/nw_js"
